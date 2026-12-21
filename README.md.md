@@ -1,8 +1,8 @@
-\# TELECOM CUSTOMER CHURN ANALYSIS
+# TELECOM CUSTOMER CHURN ANALYSIS
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -18,7 +18,7 @@ The project follows an end-to-end data analytics workflow, covering data cleanin
 
 
 
-\## 2. Business Questions
+## 2. Business Questions
 
 
 
@@ -26,17 +26,17 @@ The analysis was guided by four main business questions:
 
 
 
-1\. How many customers joined the company?
+1. How many customers joined the company?
 
-2\. What are the profiles of customers who churned, joined and stayed? Are there differences between them?
+2. What are the profiles of customers who churned, joined and stayed? Are there differences between them?
 
-3\. What are the key patterns associated with customer churn?
+3. What are the key patterns associated with customer churn?
 
-4\. Is the company losing high-value customers? If so, what strategies could help retain them?
+4. Is the company losing high-value customers? If so, what strategies could help retain them?
 
 
 
-\## 3. Dataset and Data Source
+## 3. Dataset and Data Source
 
 
 
@@ -44,15 +44,15 @@ The project uses the Telecom Customer Churn dataset provided through Maven Analy
 
 
 
-\*\*Dataset overview:\*\*
+**Dataset overview:**
 
 
 
-\- Total customer records: 7,043
+- Total customer records: 7,043
 
-\- Original fields: 39
+- Original fields: 39
 
-\- Customer statuses: Churned, Joined and Stayed
+- Customer statuses: Churned, Joined and Stayed
 
 
 
@@ -60,23 +60,23 @@ The dataset contains information about customer demographics, contracts, tenure,
 
 
 
-\## 4. Tools and Technologies
+## 4. Tools and Technologies
 
 
 
-\- \*\*Microsoft Excel:\*\* Initial data inspection and preparation.
+- **Microsoft Excel:** Initial data inspection and preparation.
 
-\- \*\*Power Query:\*\* Data cleaning, transformation and customer segmentation.
+- **Power Query:** Data cleaning, transformation and customer segmentation.
 
-\- \*\*Google BigQuery (SQL):\*\* Data investigation, aggregation, segmentation and validation of analytical results.
+- **Google BigQuery (SQL):** Data investigation, aggregation, segmentation and validation of analytical results.
 
-\- \*\*Power BI:\*\* Data modelling, DAX calculations and interactive dashboard development.
+- **Power BI:** Data modelling, DAX calculations and interactive dashboard development.
 
-\- \*\*Microsoft PowerPoint:\*\* Presentation of findings, business insights and strategic recommendations.
+- **Microsoft PowerPoint:** Presentation of findings, business insights and strategic recommendations.
 
 
 
-\## 5. Data Preparation and Methodology
+## 5. Data Preparation and Methodology
 
 
 
@@ -84,17 +84,17 @@ The data preparation process included:
 
 
 
-\- Checking customer IDs for missing values and duplicates.
+- Checking customer IDs for missing values and duplicates.
 
-\- Identifying invalid monthly charge values.
+- Identifying invalid monthly charge values.
 
-\- Creating age groups and demographic categories.
+- Creating age groups and demographic categories.
 
-\- Grouping customers by tenure and monthly charge.
+- Grouping customers by tenure and monthly charge.
 
-\- Creating customer value segments using total revenue.
+- Creating customer value segments using total revenue.
 
-\- Creating additional internet service, online security and technical support categories.
+- Creating additional internet service, online security and technical support categories.
 
 \- Reviewing data quality issues without inventing replacement values for invalid monthly charges.
 
@@ -112,15 +112,15 @@ The calculated thresholds were:
 
 
 
-\- \*\*Low Value:\*\* Total Revenue ≤ 1,010.53
+- **Low Value:** Total Revenue ≤ 1,010.53
 
-\- \*\*Medium Value:\*\* Total Revenue > 1,010.53 and ≤ 3,735.75
+- **Medium Value:** Total Revenue > 1,010.53 and ≤ 3,735.75
 
-\- \*\*High Value:\*\* Total Revenue > 3,735.75
+- **High Value:** Total Revenue > 3,735.75
 
 
 
-\### Monthly Charge Grouping
+### Monthly Charge Grouping
 
 
 
@@ -132,11 +132,11 @@ The calculated thresholds were:
 
 
 
-\- \*\*Lower Charge:\*\* Monthly Charge ≤ 35.50
+- **Lower Charge:** Monthly Charge ≤ 35.50
 
-\- \*\*Medium Charge:\*\* Monthly Charge > 35.50 and ≤ 89.90
+- **Medium Charge:\** Monthly Charge > 35.50 and ≤ 89.90
 
-\- \*\*Higher Charge:\*\* Monthly Charge > 89.90
+- **Higher Charge:** Monthly Charge > 89.90
 
 
 
@@ -144,7 +144,7 @@ Invalid and missing monthly charge values were excluded from the percentile calc
 
 
 
-\### SQL Analysis and Validation
+### SQL Analysis and Validation
 
 
 
@@ -152,17 +152,17 @@ Google BigQuery was used to investigate the business questions through SQL queri
 
 
 
-\- Common Table Expressions (CTEs).
+- Common Table Expressions (CTEs).
 
-\- Conditional grouping using CASE statements.
+- Conditional grouping using CASE statements.
 
-\- Aggregations and customer counts.
+- Aggregations and customer counts.
 
-\- Window functions.
+- Window functions.
 
-\- Percentage calculations.
+- Percentage calculations.
 
-\- Customer segmentation and comparisons.
+- Customer segmentation and comparisons.
 
 
 
@@ -170,11 +170,11 @@ SQL results were compared with corresponding Power BI analytical results to chec
 
 
 
-\## 6. Analysis and Key Findings
+## 6. Analysis and Key Findings
 
 
 
-\### 6.1 Customer Overview
+### 6.1 Customer Overview
 
 
 
