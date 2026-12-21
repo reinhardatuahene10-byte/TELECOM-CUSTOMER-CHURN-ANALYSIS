@@ -184,8 +184,6 @@ The dataset contained 7,043 customer records:
 
 | Customer Status | Customers | Share |
 
-|---|---:|---:|
-
 | Churned | 1,869 | 26.54% |
 
 | Joined | 454 | 6.45% |
